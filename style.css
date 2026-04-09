@@ -1,0 +1,87 @@
+/* Base */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Pixelify Sans", sans-serif;
+    background: url("heart-bg.jpg") center/cover no-repeat;
+}
+
+/* Envelope */
+#envelope-container {
+    text-align: center;
+    cursor: pointer;
+}
+
+#envelope {
+    width: 140px; /* smaller */
+    animation: pulse 1.5s infinite;
+}
+
+#envelope-container p {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+/* Animation */
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+}
+
+/* Letter container */
+#letter-container {
+    display: none;
+    position: fixed;
+    inset: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Letter window */
+.letter-window {
+    width: 85vw;
+    max-width: 500px; /* smaller overall */
+    padding: 120px 20px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background: url("window.png") center/contain no-repeat;
+    border-radius: 10px;
+
+    transform: scale(1.1);
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+.letter-window.open {
+    transform: scale(1);
+    opacity: 1;
+}
+
+/* Title */
+h1 {
+    font-size: 22px; /* smaller */
+    margin-bottom: 5px;
+}
+
+/* Cat image */
+.cat {
+    width: 150px; /* smaller but still cute */
+    margin: 8px 0;
+}
+
+/* Letter text */
+.letter-text {
+    font-size: 16px;
+    line-height: 1.4;
+    padding: 8px 14px;
+    background: rgba(255, 240, 240, 0.7);
+    border-radius: 10px;
+    max-width: 90%;
+}
